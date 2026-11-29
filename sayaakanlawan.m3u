@@ -1264,7 +1264,36 @@ http://skyplay.mov:8080/oswin2025ms/skyplay6081/122417
 
 
 
-
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/rmcs.png" tvg-id="rmcsport1.fr" ,RMC SPORTS 1 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/261
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/rmc2.png" tvg-id="rmcsport2.fr" , RMC SPORTS 2 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/262
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/rmc3.png" tvg-id="rmcsportlive13.fr" , RMC SPORTS 3 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/263
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/rmcs4.png" tvg-id="rmcsportlive14.fr" , RMC SPORTS 4 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/264
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/fr/bns1.png" tvg-id="beinsports1.fr" ,BEIN SPORTS 1 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/266
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/fr/bns2.png" tvg-id="beinsports2.fr" , BEIN SPORTS 2 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/267
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/fr/bns3.png" tvg-id="beinsports3.fr" ,BEIN SPORTS 3 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/268
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3601.fr" ,EUROSPORT360 1 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/925
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3602.fr" ,EUROSPORT360 2 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/924
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3603.fr" ,EUROSPORT360 3 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/923
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3604.fr" ,EUROSPORT360 4 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/922
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3605.fr" ,EUROSPORT360 5 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/921
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3606.fr" ,EUROSPORT360 6 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/1186
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3607.fr" ,EUROSPORT360 7 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/1185
+#EXTINF:-1 group-title="FRANCE SPORTS " tvg-logo="https://lo1.in/FR/ersp36.png" tvg-id="eurosport3608.fr" ,EUROSPORT360 8 HD
+http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/1184
 
 
 #EXTINF:-1 group-title="TSN Sports" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/1fba41bf57803049ca52a3131bf7b749.png" tvg-id="TSN1.ca" ,TSN 1
