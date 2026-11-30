@@ -149,8 +149,9 @@ http://013tv.com:8080/F12744/346751ce/157584
 
 
 
-#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://go4.pw/ASIA/MALAYSIA/TV1.png" tvg-id="tv1.my" , TV1 HD
-http://am71.xyz:80/1A767F96436C/33A55978AF04/1052624
+
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://logo.m3uassets.com/tv1.png" tvg-id="tv1.my" ,TV1 HD MY
+http://tv2ip.nl:2095/734824175695/183317487561/704642
 #EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://go4.pw/HUNGARIAN/TV2 Suf.png" tvg-id="tv2.my" ,TV2 HD
 http://am71.xyz:80/1A767F96436C/33A55978AF04/260557
 #EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://lo1.in/MALAY/tv3.png" tvg-id="tv3.my" ,TV3 HD
