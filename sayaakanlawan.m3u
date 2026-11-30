@@ -320,9 +320,8 @@ http://am71.xyz:80/1A767F96436C/33A55978AF04/1084431
 
 
 
-
-#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://lo1.in/MALAY/tv1.png" tvg-id="tv1.my" ,TV1 HD
-http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/34483
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://logo.m3uassets.com/tv1.png" tvg-id="tv1.my" ,TV1 HD 
+http://tv2ip.nl:2095/734824175695/183317487561/704642
 #EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://lo1.in/MALAY/tv2.png" tvg-id="tv2.my" ,TV2 HD
 http://mcwqgstx.otlza.com:80/u1DnntDw/LkYrmxug/34484
 #EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://lo1.in/MALAY/tv3.png" tvg-id="tv3.my" ,TV3 HD
