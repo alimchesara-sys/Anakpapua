@@ -442,7 +442,26 @@ http://royaltv.world:25461/live/S1048/9886/13108.ts
 http://royaltv.world:25461/live/S1048/9886/13110.ts
 
 
-
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Cricket" ,Astro Cricket
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146809
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Sports Plus" ,Astro Sports Plus
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146810
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Badminton 2" ,Astro Badminton 2
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146811
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Badminton" ,Astro Badminton
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146812
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro PL2" ,Astro PL2
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146813
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro PL" ,Astro PL
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146814
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Premier League 2" ,Astro Premier League 2
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146815
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Premier League" ,Astro Premier League
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146816
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Football" ,Astro Football
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146820
+#EXTINF:-1 group-title="ASTRO SPORTS" tvg-name="Astro Grandstand" ,Astro Grandstand
+http://31.43.191.125:8080/679598496/Gegw6m5XxWFw/146821
 
 
 #EXTINF:-1 group-title="HUB SPORT" tvg-logo="https://lo1.in/ind/Hub Sports 1.png", HUB SPORTS 1
