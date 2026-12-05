@@ -546,15 +546,15 @@ http://royaltv.world:25461/live/S1048/9886/63087.ts
 
 
 
-#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports HD(token)
+#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports HD
 http://royaltv.world:25461/live/S1048/9886/151.ts
-#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 2(token)
+#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 2
 http://royaltv.world:25461/live/S1048/9886/13766.ts
 #EXTINF:0 tvg-id="bein3hd.jsc" group-title="Bein Sports",beIN Sports 3
 http://royaltv.world:25461/live/S1048/9886/152.ts
-#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 4(live event only)
+#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 4
 http://royaltv.world:25461/live/S1048/9886/28134.ts
-#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 5(live event only)
+#EXTINF:0 tvg-id="ext" group-title="Bein Sports",beIN Sports 5
 http://royaltv.world:25461/live/S1048/9886/28135.ts
 
 
