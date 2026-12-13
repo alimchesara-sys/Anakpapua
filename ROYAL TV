@@ -1,137 +1,234 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-id="" tvg-name="ANTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png" group-title="Indonesia",ANTV
-http://013tv.com:8080/F33848/cbd9779b/165072
-#EXTINF:0 tvg-id="ext"  tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOsidlmejCEk52zG0IQqUIzzGjL9TniCNJNNNdS52JaJ-pWQSZl3JtaBYuR4eiyWHXyokWFcYBpSlKJ0AQRoiecw.png" group-title="Indonesia",Indosiar
-http://royaltv.world:25461/live/S1048/9886/105.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZO4lMmbRKgtkoJx27e2Sw_vctVlGVhED9NwpPyPZRjpasvcz90U2MF4AqNaxqL8uzv9IEbSBuuXv00RDcHLoxGYA.jpg",RCTI
-http://royaltv.world:25461/live/S1048/9886/100.ts
-#EXTINF:0 tvg-id="ext"  group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOKJnq3Fm8FDhkuy6Dc3o8kqBRI8weghIBXWl1gHLtygJuoG2Jrg37JvGqGzEw8avMJXqhtRS-s4rprNDzF-deeA.png" ,SCTV
-http://royaltv.world:25461/live/S1048/9886/101.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://play.fastkobar.my.id:8080/images/9JuFhcsUAfXHCjVotSFR80gYprT7UDiuZP-Fd3MQWRamLzqpQHwPK-Z_Gjq0GExD9n8IaeqCnM0p5B_U_7-wgEJpBLHhv32NsT2a7bJa_d-nd2C58tsz9ieDuX4PSTN3IQwa0LhkuMRd6eWM7WOgtbCtWy8cL0vlwgkMPfVnarSxoXxl4QdE2gB8Y4vCUwchphqqgyl9RlIyRsmJqJhmj9IclfXMy4ruuc1Rg4EaOAM.png" ,Moji TV
-http://royaltv.world:25461/live/S1048/9886/23533.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOF1jJxZZgrx-9IKKdU7zGuM1u6GIIhSPRN5sId3lcgx3RLcReTlGWyQm9jg6OfpInop258hP7hjc0fucusu0V4g.png",Trans TV
-http://royaltv.world:25461/live/S1048/9886/102.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOF1jJxZZgrx-9IKKdU7zGuM1u6GIIhSPRN5sId3lcgx3RLcReTlGWyQm9jg6OfpInop258hP7hjc0fucusu0V4g.png" ,Trans 7
-http://royaltv.world:25461/live/S1048/9886/103.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZO2LTHLVwFMEOcd5ySKbeNlWa6-tGaZtN2Uiy8rHLNw45DXSfqkf3tW6OMipPY1TAjMBvAdsO53AEzjAGkPEV98A.png" ,MNC TV
-http://royaltv.world:25461/live/S1048/9886/23531.ts
-#EXTINF:0 tvg-id="gtv.il" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOmNyjNLoPpvADgGlbNd0rMDTfc4C5eATZBqSOQJuBMMBbNSMVK6g2CS8ibS2SNH-7SZpmR4kvjMRt3KhZODOtNg.png",GTV
-http://royaltv.world:25461/live/S1048/9886/109.ts
-#EXTINF:0 tvg-id="TVOne.uk" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOnFMPHG_dNcyCucl2jinbbBW25bdaB-7vCsGGbcmGzhJCfUh7syp8jY776Q-RVRY_XaCIqO9ESjZgRC3T1M8TBg.png",TV One
-http://royaltv.world:25461/live/S1048/9886/107.ts
-#EXTINF:0 tvg-id="Metro.pl" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOW7NlIQznc_qSjPT_w8EncqntSoPl1UXfCltIWwQK1eRT3edCPr81aC2RYI4NMIti_dW72nGHfDumbtkzOElNLA.png",Metro TV
-http://royaltv.world:25461/live/S1048/9886/108.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOb08x2LB4zh7sH7uSxy4HWdJZkv2LLBNFYiiPfpHozeQcDgJPETKzWDVwJRgXgXwRwX0mqkrqlQ4OUBE5JUfWAg.png" ,Kompas TV
-http://royaltv.world:25461/live/S1048/9886/110.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOGieTiZWHTuNxxSFG12oxXXdcGKV75SlRgQZJeD3ZNKZeBsl0umRNspNiqq1QsyeLKFArfJw-GcDBwBqFsR7NbA.png" ,inewtv
-http://royaltv.world:25461/live/S1048/9886/99.ts
-#EXTINF:0 tvg-id="TVRIworld.id" group-title="Indonesia",TVRI
-http://royaltv.world:25461/live/S1048/9886/112.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",MD TV
-http://royaltv.world:25461/live/S1048/9886/114.ts
-#EXTINF:0 tvg-id="rtvint" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLtoq0DKKdJbCnsq-fC7EQc-LYO0rpZTj_j1SsaskS8WfwCNsYS837KWk6Fp_efWtF8jmrZomDyPqxpUAY3mOVwTVrPOoACxJLirvhuvrqyUVHow9e9YFMvZSSmLXIbQFCRPZ0BPENBEklWjiYXS-dqTLeFa8jHYMwH7XgCaQEc_cB8G7-OLnHb7Nutg1zznsCQ.jpeg" ,RTV
-http://royaltv.world:25461/live/S1048/9886/23536.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLsEF7UdXlSgvwIze8T6lWZOkVJ6aWNW4wIYJNpHN16c3n9pck4QKOKv8GHDOTxRtrrRW-YfdeK99jrmnxmHGcLbCSSXrQA3nIojC-xiC8AANA.png",CNN Indonesia
-http://royaltv.world:25461/live/S1048/9886/139.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia" tvg-logo="http://117.55.203.218:80/images/hxsuRuF3bxsgpl2_yVgKiJrBtb45AeV2fRRUZf4ceLtqzEsqvvtKwNxezxPFCgE4DVjaTDD20_HhnmSPBLofNhMdl6iLnuqgjP-TEzDuqo4Ulz6qi0WdJR6U8BLUTJJWh9BeEvT9zGEhedI3NPwgvxwnG2iCQZfwITha0U6eYPfz43XWySl0-43zuwf_rbrxr5tl-YrU8UPS-AmNqalbdw.png" ,,CNBC Indonesia
-http://royaltv.world:25461/live/S1048/9886/88816.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",JTV
-http://royaltv.world:25461/live/S1048/9886/121.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",TV9 NU
-http://royaltv.world:25461/live/S1048/9886/124.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",GARUDA TV
-http://royaltv.world:25461/live/S1048/9886/129.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",Citra drama
-http://royaltv.world:25461/live/S1048/9886/23532.ts
-#EXTINF:0 tvg-id="ext" group-title="Indonesia",My Cinema Europe
-http://royaltv.world:25461/live/S1048/9886/23537.ts
+#EXTINF:-1 group-title="INDONESIA" tvg-logo="http://platinumxmedia.xyz/images/logos/indosiar-id.png" ,Indosiar ID
+http://195.128.27.253:2095/jwMEmcuF/mESW15T/2791689
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/antv.png" tvg-id="ANTV.id" ,ANTV
+http://pic.ktiptv.online:2095/kt3029/29337850/73618
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/gg/gtv-id.png" tvg-id="GTV.id" ,GTV
+http://pic.ktiptv.online:2095/kt3029/29337850/73619
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1634025439/01hhk6wf766ctnymbqpngh5sh5.png" tvg-id="9999" ,Moji TV
+http://pic.ktiptv.online:2095/kt3029/29337850/901194
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_80.png" tvg-id="RCTI.id" ,RCTI
+http://pic.ktiptv.online:2095/kt3029/29337850/73606
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.sctv.co.id/icon.png" tvg-id="SCTV.id" ,SCTV
+http://pic.ktiptv.online:2095/kt3029/29337850/73607
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/trans_tv_id.png" tvg-id="TransTV.id" , Trans TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73608
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/trans_7_id.png" tvg-id="Trans7.id" ,Trans 7
+http://pic.ktiptv.online:2095/kt3029/29337850/73609
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tv_one_id.png" tvg-id="tvOne.id" ,TV One
+http://pic.ktiptv.online:2095/kt3029/29337850/73610
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.pngfind.com/pngs/m/568-5681026_inews-tv-logo-inews-tv-logo-png-transparent.png" tvg-id="iNews.id" , inewtv
+http://pic.ktiptv.online:2095/kt3029/29337850/73605
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/metro_tv_id.png" tvg-id="MetroTV.id" ,Metro TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73611
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/kompas-tv-id.png" tvg-id="KompasTV.id" ,Kompas TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73612
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.transtv.co.id/livetv/anytv/NET_TV_live_streaming_tv.jpg" tvg-id="VisionPrime.id" ,MD TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73615
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/mnc_id_tv.png" tvg-id="MNCTV.id" ,MNC TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73616
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ii/indosiar-id.png" tvg-id="Indosiar.id" ,Indosiar
+http://pic.ktiptv.online:2095/kt3029/29337850/73617
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tvri-id.png" tvg-id="TVRI.id" ,TVRI
+http://pic.ktiptv.online:2095/kt3029/29337850/73620
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://garuda.tv/wp-content/uploads/2025/06/result_GARUDA-TV-fotor-20250619205747.jpg" tvg-id="9999" ,GARUDA TV
+http://pic.ktiptv.online:2095/kt3029/29337850/73631
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png" tvg-id="VisionPrime.id" ,CNN Indonesia
+http://pic.ktiptv.online:2095/kt3029/29337850/73869
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/cc/citra-drama-id.png" tvg-id="13739" ,Citra drama 
+http://pic.ktiptv.online:2095/kt3029/29337850/901193
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tvn-asia-kr.png" tvg-id="tvN.id" ,TvN
+http://pic.ktiptv.online:2095/kt3029/29337850/73985
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tvnmovies.png" tvg-id="VisionPrime.id" ,TvN Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/73986
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png" ,CNBC Indonesia
+http://pic.ktiptv.online:2095/kt3029/29337850/886811
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://static.wikia.nocookie.net/warner-bros-entertainment/images/f/ff/Rajawali_Televisi.png" ,Rtv
+http://pic.ktiptv.online:2095/kt3029/29337850/946467
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/My_Cinema_Europe_HD_1.jpg" tvg-id="IDX.id" ,My Cinema Europe
+http://pic.ktiptv.online:2095/kt3029/29337850/946468
+#EXTINF:-1 group-title=" INDONESIA" tvg-logo="https://mdtelevision.com/wp-content/uploads/2026/01/MDTV-Primary-Logo-opengraph.png" tvg-id="MDTV.id" , MDTV
+http://pic.ktiptv.online:2095/kt3029/29337850/1106292
 
 
 
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro 30
-http://royaltv.world:25461/live/S1048/9886/30578.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",TV1 HD
-http://royaltv.world:25461/live/S1048/9886/1.ts
-#EXTINF:0 tvg-id="tv2.hu" group-title="Malaysia",TV2 HD
-http://royaltv.world:25461/live/S1048/9886/2.ts
-#EXTINF:0 tvg-id="tv3-lt" group-title="Malaysia",TV3 HD
-http://royaltv.world:25461/live/S1048/9886/3.ts
-#EXTINF:0 tvg-id="tv3" group-title="Malaysia",TV3 HD (B)
-http://royaltv.world:25461/live/S1048/9886/28195.ts
-#EXTINF:0 tvg-id="ntv7" group-title="Malaysia",NTV7 HD
-http://royaltv.world:25461/live/S1048/9886/5.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",8TV HD
-http://royaltv.world:25461/live/S1048/9886/6.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",TV9 HD
-http://royaltv.world:25461/live/S1048/9886/7.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Ria HD(token)
-http://royaltv.world:25461/live/S1048/9886/13.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Prima HD(token)
-http://royaltv.world:25461/live/S1048/9886/14.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Oasis HD
-http://royaltv.world:25461/live/S1048/9886/15.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Citra(token)
-http://royaltv.world:25461/live/S1048/9886/17.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Rania HD(token)
-http://royaltv.world:25461/live/S1048/9886/13554.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Astro Aura HD(token)
-http://royaltv.world:25461/live/S1048/9886/13555.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Al-Hijrah HD
-http://royaltv.world:25461/live/S1048/9886/19.ts
-#EXTINF:0 tvg-id="TVS.pl" group-title="Malaysia",TVS
-http://royaltv.world:25461/live/S1048/9886/11.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",TV OKEY HD
-http://royaltv.world:25461/live/S1048/9886/9.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Okey tv (direct source)
-http://royaltv.world:25461/live/S1048/9886/13699.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Drama Hebat
-http://royaltv.world:25461/live/S1048/9886/24990.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Oh My Ceria
-http://royaltv.world:25461/live/S1048/9886/29723.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Jom Ngaji
-http://royaltv.world:25461/live/S1048/9886/29724.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Filem Mantap
-http://royaltv.world:25461/live/S1048/9886/31401.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Drama HotPot
-http://royaltv.world:25461/live/S1048/9886/31402.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Lawak Sentral
-http://royaltv.world:25461/live/S1048/9886/31403.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",TV IKIM
-http://royaltv.world:25461/live/S1048/9886/13122.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Berita RTM
-http://royaltv.world:25461/live/S1048/9886/13123.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTB sukmaindera
-http://royaltv.world:25461/live/S1048/9886/32656.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Snap
-http://royaltv.world:25461/live/S1048/9886/32728.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Lead
-http://royaltv.world:25461/live/S1048/9886/32729.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Apetito
-http://royaltv.world:25461/live/S1048/9886/32730.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Fitrah
-http://royaltv.world:25461/live/S1048/9886/32731.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Junior
-http://royaltv.world:25461/live/S1048/9886/32732.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Roll
-http://royaltv.world:25461/live/S1048/9886/32733.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",RTM Aura
-http://royaltv.world:25461/live/S1048/9886/32734.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Salam
-http://royaltv.world:25461/live/S1048/9886/65018.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Pesona
-http://royaltv.world:25461/live/S1048/9886/65017.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Inspirasi
-http://royaltv.world:25461/live/S1048/9886/65016.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Sensasi
-http://royaltv.world:25461/live/S1048/9886/65015.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Siar
-http://royaltv.world:25461/live/S1048/9886/65014.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Degup
-http://royaltv.world:25461/live/S1048/9886/65013.ts
-#EXTINF:0 tvg-id="ext" group-title="Malaysia",Dunia Sinema
-http://royaltv.world:25461/live/S1048/9886/65012.ts
+
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://d1kuznfi1q1kpt.cloudfront.net/acm/media/uploads/featured-images/2026-08/artboard-1%402x-100.jpg" tvg-id="Astro30" ,Astro 30 
+http://pic.ktiptv.online:2095/kt3029/29337850/1022746
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/395_144.png" tvg-id="TV1" , TV1
+http://pic.ktiptv.online:2095/kt3029/29337850/25808
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/396_144.png" tvg-id="TV2" , TV2
+http://pic.ktiptv.online:2095/kt3029/29337850/25809
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/106_144.png" tvg-id="TV3" ,TV3
+http://pic.ktiptv.online:2095/kt3029/29337850/25810
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/48_144.png" tvg-id="TV9" ,TV9
+http://pic.ktiptv.online:2095/kt3029/29337850/25813
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://i.ibb.co/c8dS6nh/Sooka-Drama-Hebat.png" tvg-id="duniasinemahd" ,Drama Hebat
+http://pic.ktiptv.online:2095/kt3029/29337850/999746
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/oh-my-ceria-my.png" tvg-id="inspirasi" ,Oh My Ceria
+http://pic.ktiptv.online:2095/kt3029/29337850/1019162
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/jom-ngaji-my.png" tvg-id="degup" ,Jom Ngaji
+http://pic.ktiptv.online:2095/kt3029/29337850/1019163
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/filem-mantap-my.png" tvg-id="sensasi" ,Filem Mantap
+http://pic.ktiptv.online:2095/kt3029/29337850/1025978
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/drama-hotpot-my.png" tvg-id="pesonahd" ,Drama HotPot
+http://pic.ktiptv.online:2095/kt3029/29337850/1025979
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/lawak-sentral-my.png" tvg-id="salamhd" ,Lawak Sentral
+http://pic.ktiptv.online:2095/kt3029/29337850/1025980
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://iili.io/H88dhB4.md.png" tvg-id="101" ,Dunia Sinema
+http://pic.ktiptv.online:2095/kt3029/29337850/1113867
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/467_144.png" tvg-id="TV1" ,OKEY TV
+http://pic.ktiptv.online:2095/kt3029/29337850/656682
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="http://pic.ktiptv.online:2095/mylogo/berita-rtm-my.png" tvg-id="Berita RTM" , Berita RTM
+http://pic.ktiptv.online:2095/kt3029/29337850/900904
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroCitra_2024.png" tvg-id="AstroCitra" ,ASTRO Citra (B)
+http://pic.ktiptv.online:2095/kt3029/29337850/913177
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroRia_2024.png" tvg-id="AstroRia" ,ASTRO RIA HD (B)
+http://pic.ktiptv.online:2095/kt3029/29337850/912833
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroPrima_2024.png" tvg-id="AstroPrima" ,ASTRO PRIMA HD(token)
+http://pic.ktiptv.online:2095/kt3029/29337850/25862
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroOasis_2024.png" tvg-id="AstroOasis" ,ASTRO OASIS HD
+http://pic.ktiptv.online:2095/kt3029/29337850/25864
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroRania_2024.png" tvg-id="AstroRania" ,Astro Rania HD(token)
+http://pic.ktiptv.online:2095/kt3029/29337850/908356
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroAura_2024.png" tvg-id="AstroAura" ,Astro Aura HD(token)
+http://pic.ktiptv.online:2095/kt3029/29337850/908357
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/490_144.png" tvg-id="ZeeCinema" ,Z Cinema HD
+http://pic.ktiptv.online:2095/kt3029/29337850/911366
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-64,q:75/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/355_144.png" tvg-id="iQIYI" ,  iQiyi
+http://pic.ktiptv.online:2095/kt3029/29337850/25961
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroAEC_2024.png" tvg-id="AstroAEC" ,AEC HD
+http://pic.ktiptv.online:2095/kt3029/29337850/25968
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroQJ_2024.png" tvg-id="AstroQJ" ,Astro QJ
+http://pic.ktiptv.online:2095/kt3029/29337850/25970
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/203_144.png" tvg-id="TVBJade" ,TVBJade
+http://pic.ktiptv.online:2095/kt3029/29337850/25972
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroAOD_2024.png" tvg-id="AstroAOD" ,Astro AOD
+http://pic.ktiptv.online:2095/kt3029/29337850/912839
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroHuaHeeDai_2024.png" tvg-id="AstroHuaHeeDai" ,  AstroHuaHeeDai
+http://pic.ktiptv.online:2095/kt3029/29337850/25973
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/383_144.png" tvg-id="TVBXingHe" ,TVB XingHe
+http://pic.ktiptv.online:2095/kt3029/29337850/25977
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/425_144.png" tvg-id="TVBClassic" ,TVB Classic
+http://pic.ktiptv.online:2095/kt3029/29337850/25979
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/427_144.png" tvg-id="TVBEntertainmentNews" ,TVB Entertainment News HD
+http://pic.ktiptv.online:2095/kt3029/29337850/918425
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/134_144.png" tvg-id="CelestialMovies" ,Celestial movies
+http://pic.ktiptv.online:2095/kt3029/29337850/25981
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/187_144.png" tvg-id="CelestialClassicMovies" ,Celestial Classic Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/25982
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/382_144.png" tvg-id="PhoenixChineseChannel" ,Phoenix Chinese Channel HD
+http://pic.ktiptv.online:2095/kt3029/29337850/25984
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/190_144.png" tvg-id="tvN" , tvN HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26001
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/274_144.png" tvg-id="tvNMovies" , tvN Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/26003
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/609_144.png" tvg-id="TV1" ,Astro Daebak
+http://pic.ktiptv.online:2095/kt3029/29337850/26009
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/266_144.png" tvg-id="KPlus" ,K-plus
+http://pic.ktiptv.online:2095/kt3029/29337850/26029
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/251_144.png" tvg-id="AstroBoo" ,BOO
+http://pic.ktiptv.online:2095/kt3029/29337850/834387
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/604_144.png" tvg-id="AstroShowtime" ,Astro Showtime HD
+http://pic.ktiptv.online:2095/kt3029/29337850/916397
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroShowcase_2024.png" tvg-id="AstroShowcase" ,Astro Showcase 
+http://pic.ktiptv.online:2095/kt3029/29337850/916399
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/601_144.png" tvg-id="ROCKAction.id" , Rock Action 
+http://pic.ktiptv.online:2095/kt3029/29337850/916400
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://cdn.prod.website-files.com/67ad5259c6e804a40b4bae92/695f0d611ef33c26245ef402_XSTREAM_PRINT%20copy.png" tvg-id="RockXStream" ,Rock x Stream HD
+http://pic.ktiptv.online:2095/kt3029/29337850/916401
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://ocdn.eu/ptv2-images/logo-migrated/hbo-hd.png" tvg-id="401" ,HBO HD(sub)
+http://pic.ktiptv.online:2095/kt3029/29337850/26076
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://iili.io/Ju79nwv.md.png" tvg-id="402" ,HBO Hits (sub)
+http://pic.ktiptv.online:2095/kt3029/29337850/26077
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://www.kindpng.com/picc/m/153-1531073_transparent-hbo-svg-hbo-signature-logo-png-png.png" tvg-id="hbo.signature.id" ,HBO Signature (sub)
+http://pic.ktiptv.online:2095/kt3029/29337850/26080
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Photo.png" tvg-id="403" ,HBO Family (sub)
+http://pic.ktiptv.online:2095/kt3029/29337850/656642
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://i.imgur.com/Y282owj.png" tvg-id="Thrill.id" ,Thrill
+http://pic.ktiptv.online:2095/kt3029/29337850/26094
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/391_144.png" tvg-id="HitsMovies" , Hits Movies HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26102
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png" tvg-id="AstroFAMTime" ,FAM Time
+http://pic.ktiptv.online:2095/kt3029/29337850/916398
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://solunet.com.ar/img_chanel/49945575.png" tvg-id="1511" ,Cinemax (sub)
+http://pic.ktiptv.online:2095/kt3029/29337850/901187
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/436_144.png" tvg-id="AstroAwani" ,ASTRO Awani HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26167
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/385_144.png" tvg-id="CCTV4" ,CCTV4 HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26181
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/426_144.png" tvg-id="CGTN" ,CGTN
+http://pic.ktiptv.online:2095/kt3029/29337850/26192
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/resizedImages/CGTN_DOC_IVP_LAND_917x516.jpg" tvg-id="CGTNDocumentary" ,CGTN Documentary
+http://pic.ktiptv.online:2095/kt3029/29337850/694497
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/483_144.png" tvg-id="LoveNature" ,Love Nature
+http://pic.ktiptv.online:2095/kt3029/29337850/916402
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://images.squarespace-cdn.com/content/v1/616632df4479e534656ecf49/2017e527-15ce-4a89-acb0-6ad018d314fb/Global-Trekker_logo_primary.png" tvg-id="GlobalTrekker.id" , Global Trekker
+http://pic.ktiptv.online:2095/kt3029/29337850/916403
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://p.kindpng.com/picc/s/646-6466111_national-geographic-tv-logo-png-transparent-png.png" tvg-id="national.geographic.id" ,NatGeo HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26197
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://www.vhv.rs/dpng/d/267-2677534_natgeowild-nat-geo-wild-hd-png-download.png" tvg-id="nat.geo.wild.id" ,NatGeo Wild HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26205
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/376_144.png" tvg-id="DiscoveryChannel" ,Discovery HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26207
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/136_144.png" tvg-id="DiscoveryAsia" ,Discovery Asia
+http://pic.ktiptv.online:2095/kt3029/29337850/26209
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://p.kindpng.com/picc/s/107-1076403_animal-planet-png-animal-planet-logo-2019-transparent.png" tvg-id="556.astro" ,Animal Planet HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26211
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/144_144.png" tvg-id="History" ,History HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26213
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroCeria_2024.png" tvg-id="AstroCeria" ,Ceria 
+http://pic.ktiptv.online:2095/kt3029/29337850/912821
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroTutorTV_2024.png" tvg-id="AstroTutorTV" ,Tutor TV
+http://pic.ktiptv.online:2095/kt3029/29337850/912561
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/566_144.png" tvg-id="BlippiandFriends" ,Blippi And Friends
+http://pic.ktiptv.online:2095/kt3029/29337850/1012102
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://image.pngaaa.com/462/405462-middle.png" tvg-id="472" ,ANIMAX
+http://pic.ktiptv.online:2095/kt3029/29337850/26240
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://static.wikia.nocookie.net/dreamlogos/images/1/1f/Aniplus_Asia_logo.png" tvg-id="Aniplus" , Aniplus
+http://pic.ktiptv.online:2095/kt3029/29337850/1122906
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://www.lowyat.net/wp-content/uploads/2026/09/Pokemon-Astro-CH121.webp" ,Pokemon
+http://pic.ktiptv.online:2095/kt3029/29337850/1126272
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/465_144.png" tvg-id="551" ,Moonbug Kids
+http://pic.ktiptv.online:2095/kt3029/29337850/26200
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-64,q:75/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/371_144.png" tvg-id="CartoonNetwork" ,CARTOON NTWK HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26273
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/370_144.png" tvg-id="Nickelodeon" ,NICKELODEON HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26275
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/392_144.png" tvg-id="NickJr" ,NICK JR
+http://pic.ktiptv.online:2095/kt3029/29337850/26276
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png" tvg-id="AXN" , AXN HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26282
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/179_144.png" tvg-id="HITS" , HITS HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26284
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/338_144.png" tvg-id="TLC" ,TLC HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26285
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/369_144.png" tvg-id="CrimeInvestigation" ,C&I HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26288
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://astromedia.com.my/wp-content/uploads/2023/12/BBCEarth.png" tvg-id="BBCEarth" ,BBC Earth HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26290
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://www.clipartmax.com/png/middle/294-2940528_hgtv-program-tv-with-home-and-garden-tv-prepare-hg-tv.png" tvg-id="HGTV" ,HGTV HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26294
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://vectorseek.com/wp-content/uploads/2023/09/Dmax-Logo-Vector.svg-.png" tvg-id="DMAX.uk" ,DMAX HD
+http://pic.ktiptv.online:2095/kt3029/29337850/26296
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2020/01/14112125/Comedy-Central-logo.png" tvg-id="324.comedy.central.爆笑台.hk" ,COMEDY CENTRAL
+http://pic.ktiptv.online:2095/kt3029/29337850/26297
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://medianet.mv/media/channel/259x0-icon.png" tvg-id="473" ,Rock Entertainment HD 
+http://pic.ktiptv.online:2095/kt3029/29337850/656633
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://medianet.mv/media/channel/260x0-icon.png" tvg-id="RockAction" ,Rock Action HD 
+http://pic.ktiptv.online:2095/kt3029/29337850/656639
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/447_144.png" tvg-id="Lifetime" ,LIFETIME 
+http://pic.ktiptv.online:2095/kt3029/29337850/656641
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://rtb-images.glueapi.io/300x0/live/rtb-sukmaindera-title.png" tvg-id="9999" ,RTB sukmaindera
+http://pic.ktiptv.online:2095/kt3029/29337850/897360
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://image.pngaaa.com/462/405462-middle.png" tvg-id="472" ,ANIMAX
+http://pic.ktiptv.online:2095/kt3029/29337850/933048
+#EXTINF:-1 group-title="MALAYSIA" tvg-logo="https://medianet.mv/media/channel/260x0-icon.png" tvg-id="ROCKAction.id" ,RockAction
+http://pic.ktiptv.online:2095/kt3029/29337850/933050
+
+
 
 
 
