@@ -260,18 +260,12 @@ http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146809
 
 
 
-
-
-
-
 #EXTINF:-1 group-title="HUB SPORT" tvg-logo="https://lo1.in/ind/Hub Sports 1.png", HUB SPORTS 1
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146827
 #EXTINF:-1 group-title="HUB SPORT" tvg-logo="https://lo1.in/ind/Hub Sports 2.png" ,HUB SPORTS 2
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146826
 #EXTINF:-1 group-title="HUB SPORT" tvg-logo="https://lo1.in/ind/Hub Sports 3.png" ,HUB SPORTS 3
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/146825
-
-
 
 
 
@@ -300,7 +294,6 @@ http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/1316
 
 
 
-
 #EXTINF:-1 group-title="BEIN Sport" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORT1.png" tvg-id="beINSports1" , beIN Sports 1(token)
 http://pic.ktiptv.online:2095/kt3029/29337850/26321
 #EXTINF:-1 group-title="BEIN Sport" tvg-logo="http://linear-poster.astro.com.my/prod/logo/beINSPORTS2.png" tvg-id="beINSports2" , beIN Sports 2(token)
@@ -311,7 +304,6 @@ http://pic.ktiptv.online:2095/kt3029/29337850/26322
 http://pic.ktiptv.online:2095/kt3029/29337850/1011373
 #EXTINF:-1 group-title="BEIN Sport" tvg-logo="https://linear-poster.astro.com.my/prod/logo/beINSPORT5.png" , beIN Sports 5
 http://pic.ktiptv.online:2095/kt3029/29337850/1011374
-
 
 
 
@@ -351,6 +343,48 @@ http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/4452
 http://mjxbtzkf.ngtdt.com:80/XENON31707U/7649755691/4453
 
 
+#EXTINF:-1 group-title="SONY TEN Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sony-ten1hd.png" tvg-id="14336" ,SONY Ten 1
+http://pic.ktiptv.online:2095/kt3029/29337850/511301
+#EXTINF:-1 group-title="SONY TEN Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sony-ten2.png" tvg-id="14336" ,SONY Ten 2
+http://pic.ktiptv.online:2095/kt3029/29337850/512007
+#EXTINF:-1 group-title="SONY TEN Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/sony-ten3.png" tvg-id="SonyTen3.in" ,SONY Ten 3
+http://pic.ktiptv.online:2095/kt3029/29337850/511893
+
+
+
+#EXTINF:-1 group-title="star Sport" tvg-logo="https://medianet.mv/media/channel/55x0-icon.png" tvg-id="16072" ,Star Sports Select 1
+http://pic.ktiptv.online:2095/kt3029/29337850/905937
+#EXTINF:-1 group-title="star Sport" tvg-logo="https://medianet.mv/media/channel/186x0-icon.png" tvg-id="16074" , Star Sports Select 2
+http://pic.ktiptv.online:2095/kt3029/29337850/905938
+#EXTINF:-1 group-title="star Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/star_sports_in_1.png" ,STAR SPORTS 1
+http://pic.ktiptv.online:2095/kt3029/29337850/915314
+#EXTINF:-1 group-title="star Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/star_sports_in_2.png" ,STAR SPORTS 2
+http://pic.ktiptv.online:2095/kt3029/29337850/915315
+#EXTINF:-1 group-title="star Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/star_sports_in_3.png" ,STAR SPORTS 3
+http://pic.ktiptv.online:2095/kt3029/29337850/915316
+
+
+
+#EXTINF:-1 group-title="TNT Sports" , TNT SPORT 1 
+http://pic.ktiptv.online:2095/kt3029/29337850/932552
+#EXTINF:-1 group-title="TNT Sports" ,TNT SPORT 2 
+http://pic.ktiptv.online:2095/kt3029/29337850/932553
+#EXTINF:-1 group-title="TNT Sports" , TNT SPORT 3 
+http://pic.ktiptv.online:2095/kt3029/29337850/932554
+#EXTINF:-1 group-title="TNT Sports" ,TNT SPORT 4 
+http://pic.ktiptv.online:2095/kt3029/29337850/932555
+#EXTINF:-1 group-title="TNT  Sports" ,BT SPORT EXTRA 1 
+http://pic.ktiptv.online:2095/kt3029/29337850/932556
+#EXTINF:-1 group-title="TNT Sports" ,BT SPORT EXTRA 2 
+http://pic.ktiptv.online:2095/kt3029/29337850/932557
+#EXTINF:-1 group-title="TNT Sports" , BT SPORT EXTRA 3 
+http://pic.ktiptv.online:2095/kt3029/29337850/932558
+#EXTINF:-1 group-title="TNT Sports" ,BT SPORT EXTRA 4 
+http://pic.ktiptv.online:2095/kt3029/29337850/932559
+
+
+
+
 #EXTINF:-1 group-title="Polsat Sports",ELEVEN SPORTS 1
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/880
 #EXTINF:-1 group-title="Polsat Sports",ELEVEN SPORTS 2
@@ -381,196 +415,146 @@ http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/874
 http://ccvopojh.top:8080/VIP01425172416934294/bd040140d191/875
 
 
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/134_144.png" tvg-id="CelestialMovies.id" , Celestial Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/73655
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/187_144.png" tvg-id="CCM.id" ,Celestial Classic Movie
+http://pic.ktiptv.online:2095/kt3029/29337850/73656
+#EXTINF:-1 group-title="Movie" tvg-logo="https://i.imgur.com/Y282owj.png" tvg-id="Thrill.id" ,Thrill
+http://pic.ktiptv.online:2095/kt3029/29337850/73660
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png" tvg-id="AXN.id" ,AXN
+http://pic.ktiptv.online:2095/kt3029/29337850/73661
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/338_144.png" tvg-id="HITS.id" , Hits
+http://pic.ktiptv.online:2095/kt3029/29337850/73662
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/391_144.png" tvg-id="HitsMovies.id" ,Hits Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/73855
+#EXTINF:-1 group-title="Movie" tvg-logo="https://ocdn.eu/ptv2-images/logo-migrated/hbo-hd.png" tvg-id="401" ,HBO
+http://pic.ktiptv.online:2095/kt3029/29337850/73858
+#EXTINF:-1 group-title="Movie" tvg-logo="https://iili.io/Ju79nwv.md.png" tvg-id="402" ,HBO Hits
+http://pic.ktiptv.online:2095/kt3029/29337850/73860
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.kindpng.com/picc/m/153-1531073_transparent-hbo-svg-hbo-signature-logo-png-png.png" tvg-id="hbo.signature.id" ,HBO Signature
+http://pic.ktiptv.online:2095/kt3029/29337850/73861
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Photo.png" tvg-id="403" ,HBO Family
+http://pic.ktiptv.online:2095/kt3029/29337850/901195
+#EXTINF:-1 group-title="Movie" tvg-logo="https://solunet.com.ar/img_chanel/49945575.png" tvg-id="405" ,Cinemax
+http://pic.ktiptv.online:2095/kt3029/29337850/901196
+#EXTINF:-1 group-title="Movie" tvg-logo="https://iili.io/j5HfxS.png" tvg-id="cinemaworld.my" ,MNX HD
+http://pic.ktiptv.online:2095/kt3029/29337850/901200
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.lyngsat-logo.com/logo/tv/gg/galaxy_tv_id.png" tvg-id="9999" ,Galaxy HD
+http://pic.ktiptv.online:2095/kt3029/29337850/812074
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.lyngsat.com/logo/tv/gg/galaxy-premium-id.png" tvg-id="VisionPrime.id" ,Galaxy Premium
+http://pic.ktiptv.online:2095/kt3029/29337850/73863
+#EXTINF:-1 group-title="Movie" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/131_144.png" tvg-id="1507" ,AXN
+http://pic.ktiptv.online:2095/kt3029/29337850/515075
+#EXTINF:-1 group-title="Movie" tvg-logo="https://solunet.com.ar/img_chanel/49945575.png" tvg-id="1511" ,Cinemax
+http://pic.ktiptv.online:2095/kt3029/29337850/515076
+#EXTINF:-1 group-title="Movie" tvg-logo="https://ocdn.eu/ptv2-images/logo-migrated/hbo-hd.png" tvg-id="1573" ,HBO HD
+http://pic.ktiptv.online:2095/kt3029/29337850/870553
+#EXTINF:-1 group-title="Movie" tvg-logo="https://iili.io/Ju79nwv.md.png" tvg-id="1574" ,HBO HITS
+http://pic.ktiptv.online:2095/kt3029/29337850/870554
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.pngall.com/wp-content/uploads/15/HBO-Logo-PNG-Photo.png" tvg-id="403" ,HBO Family
+http://pic.ktiptv.online:2095/kt3029/29337850/900875
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.kindpng.com/picc/m/153-1531073_transparent-hbo-svg-hbo-signature-logo-png-png.png" tvg-id="120" ,HBO Signature
+http://pic.ktiptv.online:2095/kt3029/29337850/900881
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.ccii.com.tw/other/ch-20250917141007.png" tvg-id="1809" ,影迷數位電影台
+http://pic.ktiptv.online:2095/kt3029/29337850/870555
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.clipartmax.com/png/middle/74-741955_television-logo-warner-bros-tv-logo.png" tvg-id="1570" ,华纳电影
+http://pic.ktiptv.online:2095/kt3029/29337850/900866
+#EXTINF:-1 group-title="Movie" tvg-logo="https://etmovie.ebc.net.tw/upload/etmovie/img/logoes/mobile_logo.png" tvg-id="1502" ,东森电影
+http://pic.ktiptv.online:2095/kt3029/29337850/870557
+#EXTINF:-1 group-title="Movie" tvg-logo="https://emovie.ebc.net.tw/Images/footer-logo.png" tvg-id="1506" , 东森洋片
+http://pic.ktiptv.online:2095/kt3029/29337850/870558
+#EXTINF:-1 group-title="Movie" tvg-logo="https://freetv.fun/media/images/channel/2024/01/14/large/20240114154701302621_82.png" tvg-id="132" ,美亚电影
+http://pic.ktiptv.online:2095/kt3029/29337850/870561
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.lyngsat-logo.com/logo/tv/hh/hollywood_movie_channel.png" tvg-id="1508" , 好莱坞电影台
+http://pic.ktiptv.online:2095/kt3029/29337850/684844
+#EXTINF:-1 group-title="Movie" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@149@1840.png" tvg-id="1766" ,龙华洋片
+http://pic.ktiptv.online:2095/kt3029/29337850/515085
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ll/ls_time_movie.png" tvg-id="1504" ,龙祥时代
+http://pic.ktiptv.online:2095/kt3029/29337850/694086
+#EXTINF:-1 group-title="Movie" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv017new_mobile.png" tvg-id="1792" ,AMC电影台
+http://pic.ktiptv.online:2095/kt3029/29337850/995220
+#EXTINF:-1 group-title="Movie" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/logo_4gtv_4gtv-4gtv061_mobile.png" tvg-id="1791" ,靖天电影台
+http://pic.ktiptv.online:2095/kt3029/29337850/995222
+#EXTINF:-1 group-title="Movie" tvg-logo="https://cdn.prod.website-files.com/67ad5259c6e804a40b4bae92/695f0d611ef33c26245ef402_XSTREAM_PRINT%20copy.png" tvg-id="RockXStream" ,Rock x Stream HD
+http://pic.ktiptv.online:2095/kt3029/29337850/915593
+#EXTINF:-1 group-title="Movie" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/605ef39059d152acec6f2697a800792a.png" tvg-id="cinemaworld.my" ,MN+ HD
+http://pic.ktiptv.online:2095/kt3029/29337850/901191
+#EXTINF:-1 group-title="Movie" tvg-logo="https://datastore.vr.ctrp.sooka.my/content/images/647577WD_Movies.png" , wedotv Movies
+http://pic.ktiptv.online:2095/kt3029/29337850/947918
+#EXTINF:-1 group-title="Movie" tvg-logo="https://i.imgur.com/HYgxPVQ.png" ,MyTime Movie
+http://pic.ktiptv.online:2095/kt3029/29337850/947919
+#EXTINF:-1 group-title="Movie" tvg-logo="https://provider-static.plex.tv/epg/cms/production/39d7cc81-90e2-4ffa-a5f3-8cdc69c86db6/MIRAMAX_LOGO_VARIATION_2_-_Gabe_Evans.png" ,MIRAMAX
+http://pic.ktiptv.online:2095/kt3029/29337850/947920
+#EXTINF:-1 group-title="Movie" tvg-logo="https://raw.githubusercontent.com/mystery75/logo/main/MoviesNow.png" ,Movies Now
+http://pic.ktiptv.online:2095/kt3029/29337850/947921
+#EXTINF:-1 group-title="Movie" tvg-logo="https://raw.githubusercontent.com/tivi4kay/logo/refs/heads/main/romedynow.png" ,Romedy Now
+http://pic.ktiptv.online:2095/kt3029/29337850/991022
+#EXTINF:-1 group-title="Movie" tvg-logo="https://provider-static.plex.tv/epg/cms/production/39d7cc81-90e2-4ffa-a5f3-8cdc69c86db6/MIRAMAX_LOGO_VARIATION_2_-_Gabe_Evans.png" ,MIRAMAX
+http://pic.ktiptv.online:2095/kt3029/29337850/1113395
+#EXTINF:-1 group-title="Movie" tvg-logo="https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/LOGO-MCE.png" tvg-id="1829" ,My Cinema Europe HD
+http://pic.ktiptv.online:2095/kt3029/29337850/1124499
+#EXTINF:-1 group-title="Movie" tvg-logo="https://medianet.mv/media/channel/259x0-icon.png" tvg-id="ROCKEntertainment.id" ,RockEntertainment
+http://pic.ktiptv.online:2095/kt3029/29337850/933051
+#EXTINF:-1 group-title="Movie" tvg-logo="https://img.netzwelt.de/dw1600_dh900_sw544_sh306_sx87_sy7_sr16x9_nu2/picture/original/2024/07/sony-one-comedy-hits-sender-logo-409963.png" ,[Sony One] Comedy Hits
+http://pic.ktiptv.online:2095/kt3029/29337850/1125886
+#EXTINF:-1 group-title="Movie" tvg-logo="https://wtion.com/wp-content/uploads/Sony-One-FAVES-300x169.jpg" ,Faves
+http://pic.ktiptv.online:2095/kt3029/29337850/1125887
+#EXTINF:-1 group-title="Movie" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU4600002WX_20260812T041130SQUARE.png" , Action Hits
+http://pic.ktiptv.online:2095/kt3029/29337850/1125888
+#EXTINF:-1 group-title="Movie" tvg-logo="https://img.netzwelt.de/dw1600_dh900_sw544_sh306_sx154_sy88_sr16x9_nu2/picture/original/2024/07/sony-one-comedy-tv-409959.png" , Comedy TV
+http://pic.ktiptv.online:2095/kt3029/29337850/1125889
+#EXTINF:-1 group-title="Movie" tvg-logo="https://img.netzwelt.de/dw1600_dh900_sw464_sh261_sx88_sy49_sr16x9_nu2/picture/original/2024/07/sony-one-thriller-tv-409960.png" ,Thriller TV
+http://pic.ktiptv.online:2095/kt3029/29337850/1125890
+#EXTINF:-1 group-title="Movie" tvg-logo="https://www.visionplus.id/images/repository/114/345114-LOGO-m.png" tvg-id="StudioUniversal.id" ,Studio Universal
+http://pic.ktiptv.online:2095/kt3029/29337850/991023
 
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport1.uk" ,TNT SPORTS 1 HD
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16552
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport1.uk" ,TNT SPORTS 1 HD 720 50fps
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/43128
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport2.uk" ,TNT SPORTS 2 HD
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16551
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport2.uk" ,TNT SPORTS 2 HD 720 50fps
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/43126
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="tntsports3.uk" ,TNT SPORTS 3 HD
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16550
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="tntsports3.uk" ,TNT SPORTS 3 HD 720 50fps
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/43124
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport4.uk" ,TNT SPORTS 4 HD
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16549
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="btsport4.uk" ,TNT SPORTS 4 HD 720 50fps
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/57420
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="4seven.uk" ,TNT SPORTS EXTRA 05
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/38151
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="4seven.uk" ,TNT SPORTS EXTRA 06
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16548
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="4seven.uk" ,TNT SPORTS EXTRA 07
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16547
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="4seven.uk" ,TNT SPORTS EXTRA 08
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16546
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="4seven.uk" ,TNT SPORTS EXTRA 09
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/16545
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" ,TNT SPORTS EXTRA 10
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/57171
-#EXTINF:-1 group-title="TNT SPORTS" tvg-logo="https://lo1.in/uk/tntsport.png" tvg-id="tntsportsultimateuhd.uk" ,TNT Sports Ultimate 4K
-http://someplaylist.com:80/Twomack1971/80N0y9uNmd/60102
 
-
-#EXTINF:0 tvg-id="ext" group-title="Sports",[MY] sports plus 2
-http://royaltv.world:25461/live/S1048/9886/34566.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",SPOTV
-http://royaltv.world:25461/live/S1048/9886/149.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",SPOTV2
-http://royaltv.world:25461/live/S1048/9886/14229.ts
-#EXTINF:0 tvg-id="esp" group-title="Sports",Eurosport HD
-http://royaltv.world:25461/live/S1048/9886/153.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",W-Sports
-http://royaltv.world:25461/live/S1048/9886/148.ts
-#EXTINF:0 tvg-id="GolfChannel.us" group-title="Sports",Golf Channel HD
-http://royaltv.world:25461/live/S1048/9886/155.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",CricBuzz HD
-http://royaltv.world:25461/live/S1048/9886/157.ts
-#EXTINF:0 tvg-id="PremierSports.uk" group-title="Sports",Premier Sports
-http://royaltv.world:25461/live/S1048/9886/188.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Tennis
-http://royaltv.world:25461/live/S1048/9886/32302.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Sukan RTM
-http://royaltv.world:25461/live/S1048/9886/158.ts
-#EXTINF:0 tvg-id="MUTV.uk" group-title="Sports",MUTV
-http://royaltv.world:25461/live/S1048/9886/87197.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Elta Sport 2(badminton)
-http://royaltv.world:25461/live/S1048/9886/31975.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Elta Sports 3(badminton)
-http://royaltv.world:25461/live/S1048/9886/32309.ts
-#EXTINF:0 tvg-id="NBATV.ca" group-title="Sports",NBA TV Canada
-http://royaltv.world:25461/live/S1048/9886/183.ts
-#EXTINF:0 tvg-id="ntv-football-3" group-title="Sports",Redbull TV
-http://royaltv.world:25461/live/S1048/9886/189.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Dubai Sport 2 HD
-http://royaltv.world:25461/live/S1048/9886/191.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",Dubai Sport 3 HD
-http://royaltv.world:25461/live/S1048/9886/192.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",standby channel
-http://royaltv.world:25461/live/S1048/9886/87203.ts
-#EXTINF:0 tvg-id="ext" group-title="Sports",standby channel 2
-http://royaltv.world:25461/live/S1048/9886/87288.ts
-
-
-
-#EXTINF:0 tvg-id="ext" group-title="Movie",Thrill[sub]
-http://royaltv.world:25461/live/S1048/9886/194.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",BOO
-http://royaltv.world:25461/live/S1048/9886/246.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Astro Showcase
-http://royaltv.world:25461/live/S1048/9886/14222.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Astro Showtime HD
-http://royaltv.world:25461/live/S1048/9886/200.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Rock Action
-http://royaltv.world:25461/live/S1048/9886/206.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Rock x Stream HD
-http://royaltv.world:25461/live/S1048/9886/204.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO[sub]
-http://royaltv.world:25461/live/S1048/9886/197.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO Hits[sub]
-http://royaltv.world:25461/live/S1048/9886/203.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO Family (sub)
-http://royaltv.world:25461/live/S1048/9886/63833.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO Signature[sub]
-http://royaltv.world:25461/live/S1048/9886/205.ts
-#EXTINF:0 tvg-id="axn" group-title="Movie",AXN[sub]
-http://royaltv.world:25461/live/S1048/9886/207.ts
-#EXTINF:0 tvg-id="AXN.bg" group-title="Movie",AXN
-http://royaltv.world:25461/live/S1048/9886/208.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Hits[sub]
-http://royaltv.world:25461/live/S1048/9886/218.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Hits HD
-http://royaltv.world:25461/live/S1048/9886/219.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Hits Movies[sub]
-http://royaltv.world:25461/live/S1048/9886/220.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Hits Movies HD
-http://royaltv.world:25461/live/S1048/9886/221.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Hits Now
-http://royaltv.world:25461/live/S1048/9886/21568.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Galaxy HD[sub]
-http://royaltv.world:25461/live/S1048/9886/222.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Galaxy Premium[sub]
-http://royaltv.world:25461/live/S1048/9886/223.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Celestial Movies[sub]
-http://royaltv.world:25461/live/S1048/9886/226.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",Celestial Classic Movie
-http://royaltv.world:25461/live/S1048/9886/227.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",[TW] Rock x Stream HD
-http://royaltv.world:25461/live/S1048/9886/262.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO HD (CN)
-http://royaltv.world:25461/live/S1048/9886/12278.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO HITS (CN)
-http://royaltv.world:25461/live/S1048/9886/12279.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO Signature (CN)
-http://royaltv.world:25461/live/S1048/9886/13147.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",HBO Family (CN)
-http://royaltv.world:25461/live/S1048/9886/13146.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",CINEMAX (sub)
-http://royaltv.world:25461/live/S1048/9886/12280.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",AMC电影台
-http://royaltv.world:25461/live/S1048/9886/12285.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",靖天电影台
-http://royaltv.world:25461/live/S1048/9886/12292.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",东森洋片
-http://royaltv.world:25461/live/S1048/9886/12293.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",美亚电影
-http://royaltv.world:25461/live/S1048/9886/12295.ts
-#EXTINF:0 tvg-id="AXN.bg" group-title="Movie",AXN
-http://royaltv.world:25461/live/S1048/9886/12700.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",华纳电影
-http://royaltv.world:25461/live/S1048/9886/13145.ts
-#EXTINF:0 tvg-id="ext" group-title="Movie",FAM Time
-http://royaltv.world:25461/live/S1048/9886/64586.ts
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/369_144.png" tvg-id="CrimeInvestigation.id" ,[ID] Crime & Investigation
+http://pic.ktiptv.online:2095/kt3029/29337850/73870
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://www.vhv.rs/dpng/d/267-2677534_natgeowild-nat-geo-wild-hd-png-download.png" tvg-id="national.geographic.wild.id" ,[ID] NatGeo Wild
+http://pic.ktiptv.online:2095/kt3029/29337850/73965
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://p.kindpng.com/picc/s/646-6466111_national-geographic-tv-logo-png-transparent-png.png" tvg-id="national.geographic.id" ,[ID] NatGeo
+http://pic.ktiptv.online:2095/kt3029/29337850/73966
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/144_144.png" tvg-id="History.id" ,[ID] History
+http://pic.ktiptv.online:2095/kt3029/29337850/73968
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://p.kindpng.com/picc/s/107-1076403_animal-planet-png-animal-planet-logo-2019-transparent.png" tvg-id="animal.planet.id" ,[ID] Animal Planet
+http://pic.ktiptv.online:2095/kt3029/29337850/73969
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/376_144.png" tvg-id="DiscoveryChannel" ,[ID] Discovery Channel
+http://pic.ktiptv.online:2095/kt3029/29337850/73970
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://www.clipartmax.com/png/middle/294-2940528_hgtv-program-tv-with-home-and-garden-tv-prepare-hg-tv.png" tvg-id="HGTV" ,[ID] HGTV
+http://pic.ktiptv.online:2095/kt3029/29337850/73975
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/338_144.png" tvg-id="TLC" ,[ID] TLC
+http://pic.ktiptv.online:2095/kt3029/29337850/73977
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/376_144.png" tvg-id="DiscoveryChannel" ,[USA] Discovery Channel
+http://pic.ktiptv.online:2095/kt3029/29337850/511352
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/798d28201192825.Y3JvcCwxMzgwLDEwODAsMjcwLDA.png" tvg-id="FoodNetwork.uk" ,[UK] Food Network
+http://pic.ktiptv.online:2095/kt3029/29337850/511369
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://www.asiadigital.com.tw/wp-content/uploads/20221209100957_3.png" tvg-id="1592" ,[TW] 亞洲旅遊台
+http://pic.ktiptv.online:2095/kt3029/29337850/515100
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/136_144.png" tvg-id="1586" ,[TW] Discovery Asia
+http://pic.ktiptv.online:2095/kt3029/29337850/698399
+#EXTINF:-1 group-title="Documentary" tvg-logo="http://i0.hdslb.com/bfs/archive/c284e23b51073f1b4ca63beb0b6d071fdeae6ab7.png" tvg-id="1460" ,[TW] 探索频道
+http://pic.ktiptv.online:2095/kt3029/29337850/870683
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://cms.bbcasia.com/sites/default/files/2021-05/Lifestyle.jpg" tvg-id="1568" ,[TW]  BBC lifestyle
+http://pic.ktiptv.online:2095/kt3029/29337850/870684
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://vectorseek.com/wp-content/uploads/2023/09/Dmax-Logo-Vector.svg-.png" tvg-id="1590" ,[TW] 探索動力
+http://pic.ktiptv.online:2095/kt3029/29337850/870687
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://p.kindpng.com/picc/s/107-1076403_animal-planet-png-animal-planet-logo-2019-transparent.png" tvg-id="1462" ,[TW] 动物星球
+http://pic.ktiptv.online:2095/kt3029/29337850/870689
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/447_144.png" tvg-id="199" ,[TW] lifetime
+http://pic.ktiptv.online:2095/kt3029/29337850/900851
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://banner2.cleanpng.com/20180430/arq/kisspng-science-television-channel-discovery-channel-telev-5ae74fa8dd8354.2143045115251086489073.jpg" tvg-id="1585" ,[TW] 探索科学
+http://pic.ktiptv.online:2095/kt3029/29337850/1013875
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/369_144.png" tvg-id="120" ,[TW] C&I HD
+http://pic.ktiptv.online:2095/kt3029/29337850/1013876
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/144_144.png" tvg-id="1783" ,[TW] History
+http://pic.ktiptv.online:2095/kt3029/29337850/1124500
+#EXTINF:-1 group-title="Documentary" tvg-logo="https://www.visionplus.id/images/repository/392/273392-LOGO-m.png" tvg-id="BuddyStar.id" ,[ID] Buddy Star
+http://pic.ktiptv.online:2095/kt3029/29337850/698400
+#EXTINF:-1 group-title="Documentary" tvg-id="1804" ,[TW] 視納華仁紀實頻道
+http://pic.ktiptv.online:2095/kt3029/29337850/995278
+#EXTINF:-1 group-title="Documentary" tvg-id="1592" ,[TW] 亚洲旅游 AsiaTravel
+http://pic.ktiptv.online:2095/kt3029/29337850/1003302
 
 
 
-#EXTINF:0 tvg-id="LoveNature" group-title="Documentary",Love Nature
-http://royaltv.world:25461/live/S1048/9886/298.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",Global Trekker
-http://royaltv.world:25461/live/S1048/9886/299.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",NatGeo Wild[sub]
-http://royaltv.world:25461/live/S1048/9886/300.ts
-#EXTINF:0 tvg-id="natgeowild" group-title="Documentary",NatGeo Wild HD
-http://royaltv.world:25461/live/S1048/9886/301.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",Discovery Channel[sub]
-http://royaltv.world:25461/live/S1048/9886/303.ts
-#EXTINF:0 tvg-id="discov_east" group-title="Documentary",Discovery HD
-http://royaltv.world:25461/live/S1048/9886/304.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",Discovery Asia
-http://royaltv.world:25461/live/S1048/9886/305.ts
-#EXTINF:0 tvg-id="history" group-title="Documentary",History[sub]
-http://royaltv.world:25461/live/S1048/9886/306.ts
-#EXTINF:0 tvg-id="history-rus" group-title="Documentary",History HD
-http://royaltv.world:25461/live/S1048/9886/307.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",Animal Planet[sub]
-http://royaltv.world:25461/live/S1048/9886/308.ts
-#EXTINF:0 tvg-id="animal-hd" group-title="Documentary",Animal Planet HD
-http://royaltv.world:25461/live/S1048/9886/309.ts
-#EXTINF:0 tvg-id="ext" group-title="Documentary",Crime & Investigation[sub]
-http://royaltv.world:25461/live/S1048/9886/310.ts
-#EXTINF:0 tvg-id="CrimeAndInvestigationNetwork.uk" group-title="Documentary",Crime & Investigation HD
-http://royaltv.world:25461/live/S1048/9886/311.ts
-
-
-#EXTINF:0 tvg-id="tlc" group-title="Lifestyle",TLC[sub]
-http://royaltv.world:25461/live/S1048/9886/283.ts
-#EXTINF:0 tvg-id="tlc-russia" group-title="Lifestyle",TLC HD
-http://royaltv.world:25461/live/S1048/9886/284.ts
-#EXTINF:0 tvg-id="hgtv" group-title="Lifestyle",HGTV[sub]
-http://royaltv.world:25461/live/S1048/9886/285.ts
-#EXTINF:0 tvg-id="hgtv" group-title="Lifestyle",HGTV HD
-http://royaltv.world:25461/live/S1048/9886/286.ts
-#EXTINF:0 tvg-id="food-network-rus" group-title="Lifestyle",Food Network HD
-http://royaltv.world:25461/live/S1048/9886/289.ts
-#EXTINF:0 tvg-id="DMAX.it" group-title="Lifestyle",DMAX HD
-http://royaltv.world:25461/live/S1048/9886/292.ts
-#EXTINF:0 tvg-id="ComedyCentral.uk" group-title="Lifestyle",Comedy Central
-http://royaltv.world:25461/live/S1048/9886/294.ts
-#EXTINF:0 tvg-id="BBCEarth.pl" group-title="Lifestyle",BBC Earth HD
-http://royaltv.world:25461/live/S1048/9886/295.ts
-#EXTINF:0 tvg-id="ext" group-title="Lifestyle",Asian Food Network
-http://royaltv.world:25461/live/S1048/9886/14227.ts
-#EXTINF:0 tvg-id="Lifetime.ar" group-title="Lifestyle",LIFETIME
-http://royaltv.world:25461/live/S1048/9886/30264.ts
