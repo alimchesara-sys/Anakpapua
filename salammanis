@@ -253,9 +253,7 @@ http://195.128.27.253:2095/jwMEmcuF/mESW15T/563014
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115621
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/bbclifestyle.png" tvg-id="206:bbclife.th" ,BBC Lifestyle HD TH
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115626
-#EXTINF:-1 group-title="Thailand" tvg-logo="://logo.m3uassets.com/blueantentertainment.png" tvg-id="ROCK X STREAM" ,ROCK X STREAM
-http://195.128.27.253:2095/jwMEmcuF/mESW15T/115628
-#EXTINF:-1 group-title="Thailand" tvg-logo="://logo.m3uassets.com/blueantentertainment.png" tvg-id="ROCK ENTERTEINMENT" ,ROCK enterteinment
+#EXTINF:-1 group-title="Thailand" tvg-logo="://logo.m3uassets.com/blueantentertainment.png" tvg-id="ROCK ENTERTEINMENT" ,ROCK X Streams
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115629
 #EXTINF:-1 group-title="Thailand" tvg-logo="https://logo.m3uassets.com/celestialclassicmovies.png" tvg-id="celestialclassicmovies.th" ,Celestial Classic Movies TH
 http://195.128.27.253:2095/jwMEmcuF/mESW15T/115635
